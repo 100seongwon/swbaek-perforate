@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "swbaek_perforate_cad"
+version = "1.1.5"
+name = "Swbaek Perforate Bridge"
+tagline = "Convert Perforate Geometry Nodes patterns to NURBS Proto solids"
+maintainer = "Swbaek"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Modeling"]
